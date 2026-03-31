@@ -1,0 +1,711 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>JOOS — Freshness In Every Sip | Premium Fresh Juice Brand</title>
+    <meta name="description"
+        content="JOOS is a premium fresh juice brand delivering real, natural juice made fresh. No preservatives. Pure refreshment in every sip. Explore our range of natural fruit juices." />
+    <meta name="keywords"
+        content="fresh juice brand, natural juice, premium juice, fresh drinks, fruit juice, healthy refreshment, Joos, JOOS by FAS International, cold pressed juice" />
+    <meta name="robots" content="index, follow" />
+    <meta name="author" content="JOOS by FAS International" />
+    <link rel="stylesheet" href="src/css/styles.css" />
+    <link rel="canonical" href="https://joos.byfas.com/" />
+
+    <!-- Open Graph -->
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="JOOS — Freshness In Every Sip" />
+    <meta property="og:description"
+        content="Real juice. Made fresh. No preservatives. Just pure, natural refreshment." />
+    <meta property="og:url" content="https://joos.byfas.com/" />
+    <meta property="og:image" content="https://joos.byfas.com/og-image.jpg" />
+    <meta property="og:site_name" content="JOOS" />
+
+    <!-- Twitter Card -->
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="JOOS — Freshness In Every Sip" />
+    <meta name="twitter:description"
+        content="Real juice. Made fresh. No preservatives. Just pure, natural refreshment." />
+    <meta name="twitter:image" content="https://joos.byfas.com/og-image.jpg" />
+
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+        href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;0,900;1,400;1,700&family=DM+Sans:wght@300;400;500;600&family=Bebas+Neue&display=swap"
+        rel="stylesheet" />
+</head>
+
+<body>
+
+    <!-- NAV -->
+    <nav id="navbar">
+        <a class="nav-logo" href="#hero" aria-label="JOOS Home">JOOS.</a>
+        <ul class="nav-links">
+            <li><a href="#about">Story</a></li>
+            <li><a href="#products">Juices</a></li>
+            <li><a href="#freshness">Freshness</a></li>
+            <li><a href="#gallery">Gallery</a></li>
+            <li><a href="#contact" class="nav-cta">Order Now</a></li>
+        </ul>
+        <div class="hamburger" id="hamburger" aria-label="Open menu" role="button" tabindex="0">
+            <span></span><span></span><span></span>
+        </div>
+    </nav>
+
+    <!-- MOBILE MENU -->
+    <div class="mobile-menu" id="mobileMenu" role="dialog" aria-label="Navigation menu">
+        <span class="mobile-close" id="mobileClose" aria-label="Close menu">✕</span>
+        <a href="#about" onclick="closeMobile()">Our Story</a>
+        <a href="#products" onclick="closeMobile()">Juices</a>
+        <a href="#freshness" onclick="closeMobile()">Freshness</a>
+        <a href="#gallery" onclick="closeMobile()">Gallery</a>
+        <a href="#faq" onclick="closeMobile()">FAQ</a>
+        <a href="#contact" onclick="closeMobile()">Contact</a>
+    </div>
+
+    <!-- HERO -->
+    <section id="hero" aria-label="Hero — JOOS Fresh Juice Brand">
+        <div class="hero-bg-text">
+            <span>JOOS JOOS JOOS JOOS JOOS JOOS JOOS JOOS JOOS JOOS</span>
+        </div>
+        <div class="blob blob-1"></div>
+        <div class="blob blob-2"></div>
+        <div class="blob blob-3"></div>
+        <div class="hero-inner">
+            <p class="hero-eyebrow">100% Natural · No Preservatives · Real Fresh Juice</p>
+            <h1 class="hero-title">JOOS.</h1>
+            <p class="hero-tagline">"Freshness In Every Sip"</p>
+            <div class="hero-btns">
+                <a href="#products" class="btn-primary">Explore Juices</a>
+                <a href="#contact" class="btn-outline">Order Now</a>
+            </div>
+        </div>
+        <div class="scroll-hint">
+            <span>Scroll</span>
+            <div class="scroll-line"></div>
+        </div>
+    </section>
+
+    <!-- TICKER -->
+    <div class="ticker-strip" aria-hidden="true">
+        <div class="ticker-track">
+            <span class="ticker-item"><span class="ticker-dot"></span>Watermelon</span>
+            <span class="ticker-item"><span class="ticker-dot"></span>Grape Juice</span>
+            <span class="ticker-item"><span class="ticker-dot"></span>Custard Apple</span>
+            <span class="ticker-item"><span class="ticker-dot"></span>Iced Coffee</span>
+            <span class="ticker-item"><span class="ticker-dot"></span>200% Fresh</span>
+            <span class="ticker-item"><span class="ticker-dot"></span>No Preservatives</span>
+            <span class="ticker-item"><span class="ticker-dot"></span>Real Ingredients</span>
+            <span class="ticker-item"><span class="ticker-dot"></span>Pure Refreshment</span>
+            <!-- duplicate for infinite loop -->
+            <span class="ticker-item"><span class="ticker-dot"></span>Watermelon</span>
+            <span class="ticker-item"><span class="ticker-dot"></span>Grape Juice</span>
+            <span class="ticker-item"><span class="ticker-dot"></span>Custard Apple</span>
+            <span class="ticker-item"><span class="ticker-dot"></span>Iced Coffee</span>
+            <span class="ticker-item"><span class="ticker-dot"></span>200% Fresh</span>
+            <span class="ticker-item"><span class="ticker-dot"></span>No Preservatives</span>
+            <span class="ticker-item"><span class="ticker-dot"></span>Real Ingredients</span>
+            <span class="ticker-item"><span class="ticker-dot"></span>Pure Refreshment</span>
+        </div>
+    </div>
+
+    <!-- ABOUT -->
+    <section id="about" aria-labelledby="about-heading">
+        <div class="container">
+            <div class="about-grid">
+                <div class="about-visual reveal-left">
+                    <div class="about-card-main" role="img" aria-label="JOOS brand visual identity">
+                        <img src="src/assets/about-main.png" alt="JOOS Brand" class="about-main-img">
+                    </div>
+                    <div class="about-floating-badge" aria-label="Since 2024, 100% fresh">
+                        <span class="badge-inner">EST.<br />2024<br />100%<br />FRESH</span>
+                    </div>
+                </div>
+                <div class="about-text reveal-right">
+                    <p class="section-label">Our Story</p>
+                    <h2 class="section-title" id="about-heading">Built on a<br /><em>Simple Promise.</em></h2>
+                    <blockquote class="about-quote">
+                        "Real juice, made fresh — nothing more, nothing less."
+                    </blockquote>
+                    <p class="section-body">
+                        JOOS was born from a belief that great juice doesn't need anything artificial. Every bottle we
+                        make starts with carefully selected, naturally ripened fruits and ingredients — then goes
+                        straight to you. No shortcuts. No fillers. Just real, honest freshness you can taste in every
+                        single sip.
+                    </p>
+                    <p class="section-body" style="margin-top:16px;">
+                        We are proudly a brand under <strong>FAS International</strong> — a growing family of brands
+                        committed to quality, reliability, and building businesses that stand for something real.
+                    </p>
+                    <div class="about-stats">
+                        <div class="stat-item reveal delay-1">
+                            <div class="stat-num">200%</div>
+                            <div class="stat-label">Fresh Promise</div>
+                        </div>
+                        <div class="stat-item reveal delay-2">
+                            <div class="stat-num">0%</div>
+                            <div class="stat-label">Preservatives</div>
+                        </div>
+                        <div class="stat-item reveal delay-3">
+                            <div class="stat-num">4+</div>
+                            <div class="stat-label">Juice Varieties</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- PRODUCTS -->
+    <section id="products" aria-labelledby="products-heading">
+        <div class="container">
+            <div class="products-header reveal">
+                <p class="section-label">Our Juices</p>
+                <h2 class="section-title" id="products-heading">Pure Refreshment,<br /><em>Every Flavour.</em></h2>
+                <p class="section-body" style="margin: 16px auto 0; text-align:center;">
+                    Every bottle of JOOS is a celebration of natural flavour. Cold-prepared, freshness-first, and made
+                    to energize your day.
+                </p>
+            </div>
+            <div class="products-grid">
+                <article class="product-card card-watermelon reveal-scale delay-1">
+                    <div class="product-card-inner" data-flavor="WATERMELON">
+                        <span class="bestseller-tag">⭐ Best Seller</span>
+                        <div class="product-bottle-wrap">
+                            <img src="src/assets/watermelon-bottle.png" alt="JOOS Watermelon juice bottle"
+                                class="product-bottle-img">
+                        </div>
+                        <div class="product-info">
+                            <h3 class="product-name">Watermelon</h3>
+                            <p class="product-sub">Pure Refreshment</p>
+                            <span class="product-badge">200ml · No Preservatives</span>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="product-card card-grape reveal-scale delay-2">
+                    <div class="product-card-inner" data-flavor="GRAPE">
+                        <div class="product-bottle-wrap">
+                            <img src="src/assets/grape-bottle.png" alt="JOOS Grape juice bottle"
+                                class="product-bottle-img">
+                        </div>
+                        <div class="product-info">
+                            <h3 class="product-name">Grape</h3>
+                            <p class="product-sub">Rich & Natural</p>
+                            <span class="product-badge">200ml · 100% Fresh</span>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="product-card card-custard reveal-scale delay-3">
+                    <div class="product-card-inner" data-flavor="CUSTARD">
+                        <div class="product-bottle-wrap">
+                            <img src="src/assets/custard-bottle.png" alt="JOOS Custard Apple juice bottle"
+                                class="product-bottle-img">
+
+                        </div>
+                        <div class="product-info">
+                            <h3 class="product-name" style="color:var(--dark)">Custard Apple</h3>
+                            <p class="product-sub" style="color:rgba(0,0,0,0.6)">Creamy & Sweet</p>
+                            <span class="product-badge"
+                                style="background:rgba(0,0,0,0.12);border-color:rgba(0,0,0,0.15);color:var(--dark)">200ml
+                                · Real Fruit</span>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="product-card card-coffee reveal-scale delay-4">
+                    <div class="product-card-inner" data-flavor="COFFEE">
+                        <div class="product-bottle-wrap">
+                            <img src="src/assets/coffee-bottle.png" alt="JOOS Iced Coffee bottle"
+                                class="product-bottle-img">
+                        </div>
+                        <div class="product-info">
+                            <h3 class="product-name">Iced Coffee</h3>
+                            <p class="product-sub">Bold & Energizing</p>
+                            <span class="product-badge">200ml · Fresh Brew</span>
+                        </div>
+                    </div>
+                </article>
+            </div>
+
+            <div style="text-align:center; margin-top: 56px;" class="reveal">
+                <a href="#contact" class="btn-pink">Get in Touch to Order →</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- FRESHNESS PROMISE -->
+    <section id="freshness" aria-labelledby="freshness-heading">
+        <div class="container">
+            <div class="freshness-grid">
+                <div>
+                    <p class="section-label reveal">The Freshness Promise</p>
+                    <h2 class="section-title reveal" id="freshness-heading">Naturally Made,<br /><em>Honestly
+                            Served.</em></h2>
+                    <p class="section-body reveal" style="margin-top:20px;">
+                        At JOOS, freshness isn't a marketing line — it's our whole reason for existing. We don't use
+                        preservatives, artificial colours, or flavour enhancers. What you taste is exactly what nature
+                        intended.
+                    </p>
+                    <div class="freshness-pillars">
+                        <div class="pillar-card reveal delay-1">
+                            <div class="pillar-icon">🌱</div>
+                            <h3 class="pillar-title">Real Ingredients</h3>
+                            <p class="pillar-desc">Carefully sourced fruits and natural produce, selected at peak
+                                ripeness.</p>
+                        </div>
+                        <div class="pillar-card reveal delay-2">
+                            <div class="pillar-icon">✨</div>
+                            <h3 class="pillar-title">No Additives</h3>
+                            <p class="pillar-desc">Zero preservatives, artificial colours, or flavour enhancers. Ever.
+                            </p>
+                        </div>
+                        <div class="pillar-card reveal delay-3">
+                            <div class="pillar-icon">⚡</div>
+                            <h3 class="pillar-title">Pure Energy</h3>
+                            <p class="pillar-desc">Natural sugars and vitamins that fuel your body the right way.</p>
+                        </div>
+                        <div class="pillar-card reveal delay-4">
+                            <div class="pillar-icon">💧</div>
+                            <h3 class="pillar-title">Made Fresh</h3>
+                            <p class="pillar-desc">Every batch prepared fresh — from fruit to bottle, no compromise.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="freshness-visual reveal-right">
+                    <div class="freshness-big-card">
+                        <div class="freshness-percent">200%</div>
+                        <h3 class="freshness-percent-label">Fresh. Every Time.</h3>
+                        <p class="freshness-promise-text">
+                            We don't just promise freshness — we build every bottle around it. From ingredient selection
+                            to your first sip, JOOS delivers pure, natural refreshment without compromise.
+                        </p>
+                        <div class="no-preservatives-chip">
+                            <span class="chip-dot"></span>
+                            No Added Preservatives
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- INGREDIENTS -->
+    <section id="ingredients" aria-labelledby="ingredients-heading">
+        <div class="container">
+            <div class="ingredients-heading reveal">
+                <p class="section-label" style="color:var(--pink-light)">What Goes In</p>
+                <h2 class="section-title" id="ingredients-heading">Made With <em>Nature's Best.</em></h2>
+                <p class="section-body" style="margin: 16px auto 48px; text-align:center;">
+                    Only the finest, most natural ingredients make it into a JOOS bottle.
+                </p>
+            </div>
+            <div class="ingredients-list">
+                <div class="ingredient-pill reveal delay-1"><span class="ingredient-emoji">🍉</span> Watermelon</div>
+                <div class="ingredient-pill reveal delay-1"><span class="ingredient-emoji">🍇</span> Fresh Grapes</div>
+                <div class="ingredient-pill reveal delay-2"><span class="ingredient-emoji">🍏</span> Custard Apple</div>
+                <div class="ingredient-pill reveal delay-2"><span class="ingredient-emoji">☕</span> Coffee Beans</div>
+                <div class="ingredient-pill reveal delay-3"><span class="ingredient-emoji">🌿</span> Natural Herbs</div>
+                <div class="ingredient-pill reveal delay-3"><span class="ingredient-emoji">💧</span> Pure Water</div>
+                <div class="ingredient-pill reveal delay-4"><span class="ingredient-emoji">🍋</span> Citrus Zest</div>
+                <div class="ingredient-pill reveal delay-4"><span class="ingredient-emoji">🫚</span> Cold Pressed</div>
+                <div class="ingredient-pill reveal delay-5"><span class="ingredient-emoji">🌾</span> No Fillers</div>
+            </div>
+        </div>
+    </section>
+
+    <!-- PROCESS -->
+    <section id="process" aria-labelledby="process-heading">
+        <div class="container">
+            <div class="process-header reveal">
+                <p class="section-label">How We Do It</p>
+                <h2 class="section-title" id="process-heading">From Fruit to <em>Your Hands.</em></h2>
+                <p class="section-body" style="margin: 16px auto 0; text-align:center;">
+                    Our process is simple, clean, and committed to preserving every drop of natural flavour.
+                </p>
+            </div>
+            <div class="process-steps">
+                <div class="process-step reveal delay-1">
+                    <div class="step-num">
+                        <img src="src/assets/tree.webp" alt="Source Step" class="step-icon-img">
+                    </div>
+                    <h3 class="step-title">Source</h3>
+                    <p class="step-desc">We hand-pick only the freshest, naturally ripened fruits and ingredients from
+                        trusted sources.</p>
+                </div>
+                <div class="process-step reveal delay-2">
+                    <div class="step-num">
+                        <img src="src/assets/knife.webp" alt="Source Step" class="step-icon-img">
+                    </div>
+                    <h3 class="step-title">Prepare</h3>
+                    <p class="step-desc">Each ingredient is cleaned, prepared, and processed with precision and care —
+                        no shortcuts.</p>
+                </div>
+                <div class="process-step reveal delay-3">
+                    <div class="step-num">
+                        <img src="src/assets/blender.webp" alt="Source Step" class="step-icon-img">
+                    </div>
+                    <h3 class="step-title">Press & Blend</h3>
+                    <p class="step-desc">Fresh-pressed and blended to capture maximum flavour, nutrition, and natural
+                        goodness.</p>
+                </div>
+                <div class="process-step reveal delay-4">
+                    <div class="step-num">
+                        <img src="src/assets/delivery.webp" alt="Source Step" class="step-icon-img">
+                    </div>
+                    <h3 class="step-title">Bottle & Deliver</h3>
+                    <p class="step-desc">Sealed fresh and delivered to your hands — from our process to your first
+                        refreshing sip.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- GALLERY -->
+    <section id="gallery" aria-labelledby="gallery-heading">
+        <div class="container">
+            <div class="gallery-header reveal">
+                <p class="section-label">Visual Gallery</p>
+                <h2 class="section-title" id="gallery-heading">The JOOS <em>Experience.</em></h2>
+                <p class="section-body" style="margin: 16px auto 0; text-align:center;">
+                    A brand built for the feed and beyond. Follow us <strong>@joos.byfas</strong> for daily freshness.
+                </p>
+            </div>
+            <div class="gallery-grid">
+                <div class="gallery-card gc-red reveal-scale delay-1">
+                    <div class="gallery-visual" role="img" aria-label="JOOS Watermelon - Pure Refreshment">
+                        <img src="src/assets/gallery-1.jpg" alt="JOOS Watermelon" class="gallery-img">
+                    </div>
+                    <div class="gallery-overlay">
+                        <div class="gallery-overlay-content">
+                            <div class="insta-icon">📸</div>
+                            <p>@joos.byfas</p>
+                        </div>
+                    </div>
+                    <div class="gallery-label">
+                        <div class="gallery-flavor-name">Watermelon</div>
+                        <div class="gallery-handle">Pure Refreshment · Best Seller</div>
+                    </div>
+                </div>
+
+                <div class="gallery-card gc-purple reveal-scale delay-2">
+                    <div class="gallery-visual" role="img" aria-label="JOOS Watermelon - Pure Refreshment">
+                        <img src="src/assets/gallery-2.jpg" alt="JOOS Watermelon" class="gallery-img">
+                    </div>
+                    <div class="gallery-overlay">
+                        <div class="gallery-overlay-content">
+                            <div class="insta-icon">📸</div>
+                            <p>@joos.byfas</p>
+                        </div>
+                    </div>
+                    <div class="gallery-label">
+                        <div class="gallery-flavor-name">Grape Juice</div>
+                        <div class="gallery-handle">Rich & Full-Bodied</div>
+                    </div>
+                </div>
+
+                <div class="gallery-card gc-yellow reveal-scale delay-3">
+                    <div class="gallery-visual" role="img" aria-label="JOOS Watermelon - Pure Refreshment">
+                        <img src="src/assets/gallery-3.jpg" alt="JOOS Watermelon" class="gallery-img">
+                    </div>
+                    <div class="gallery-overlay">
+                        <div class="gallery-overlay-content">
+                            <div class="insta-icon">📸</div>
+                            <p>@joos.byfas</p>
+                        </div>
+                    </div>
+                    <div class="gallery-label">
+                        <div class="gallery-flavor-name">Custard Apple</div>
+                        <div class="gallery-handle">Creamy & Natural</div>
+                    </div>
+                </div>
+
+                <div class="gallery-card gallery-card-wide gc-brown reveal-scale delay-1">
+                    <div class="gallery-visual" role="img" aria-label="JOOS Watermelon - Pure Refreshment">
+                        <img src="src/assets/gallery-4.jpg" alt="JOOS Watermelon" class="gallery-img">
+                    </div>
+                    <div class="gallery-overlay">
+                        <div class="gallery-overlay-content">
+                            <div class="insta-icon">📸</div>
+                            <p>@joos.byfas</p>
+                        </div>
+                    </div>
+                    <div class="gallery-label">
+                        <div class="gallery-flavor-name">Iced Coffee</div>
+                        <div class="gallery-handle">Bold, Fresh, Energizing · @joos.byfas</div>
+                    </div>
+                </div>
+
+                <div class="gallery-card gc-pink reveal-scale delay-2">
+                    <div class="gallery-visual" data-text="FRESH" role="img" aria-label="JOOS brand freshness visual">
+                        <span
+                            style="font-family:var(--font-hero);font-size:4rem;color:rgba(255,255,255,0.9);position:relative;z-index:1;">200%<br />FRESH</span>
+                    </div>
+                    <!-- <div class="gallery-overlay">
+                        <div class="gallery-overlay-content">
+                            <div class="insta-icon">📸</div>
+                            <p>@joos.byfas</p>
+                        </div>
+                    </div> -->
+                    <div class="gallery-label">
+                        <div class="gallery-flavor-name">Our Promise</div>
+                        <div class="gallery-handle">Freshness In Every Sip</div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="gallery-cta reveal">
+                <a href="https://www.instagram.com/joos.byfas" target="_blank" rel="noopener noreferrer"
+                    class="btn-dark" aria-label="Follow JOOS on Instagram">
+                    <span>📷</span> Follow @joos.byfas
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA BAND -->
+    <section id="cta-band" aria-labelledby="cta-heading">
+        <p class="cta-band-eyebrow reveal">Ready For Something Fresh?</p>
+        <h2 class="cta-band-title reveal" id="cta-heading">Your Next Favourite<br />Drink Is Waiting.</h2>
+        <p class="cta-band-sub reveal">Real. Fresh. Honest. That's JOOS. Order now or get in touch — we'd love to bring
+            freshness to your day.</p>
+        <div class="cta-band-btns reveal">
+            <a href="#contact" class="btn-primary">Order Now</a>
+            <a href="#contact" class="btn-outline">Contact Us</a>
+        </div>
+    </section>
+
+    <!-- FAQ -->
+    <section id="faq" aria-labelledby="faq-heading">
+        <div class="container">
+            <div class="faq-header reveal">
+                <p class="section-label">Got Questions?</p>
+                <h2 class="section-title" id="faq-heading">We Have <em>Answers.</em></h2>
+            </div>
+            <div class="faq-list">
+                <div class="faq-item">
+                    <div class="faq-q" onclick="toggleFAQ(this)" aria-expanded="false">
+                        Are JOOS juices 100% fresh with no preservatives?
+                        <span class="faq-icon">+</span>
+                    </div>
+                    <div class="faq-a">
+                        <div class="faq-a-inner">Absolutely. Every JOOS drink is made fresh with real, natural
+                            ingredients and zero added preservatives, artificial colours, or flavour enhancers. What you
+                            taste is exactly what nature provides.</div>
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <div class="faq-q" onclick="toggleFAQ(this)" aria-expanded="false">
+                        What flavours does JOOS offer?
+                        <span class="faq-icon">+</span>
+                    </div>
+                    <div class="faq-a">
+                        <div class="faq-a-inner">We currently offer Watermelon (our best seller!), Grape, Custard Apple,
+                            and Iced Coffee — each one freshly prepared to deliver pure, natural refreshment. More
+                            flavours are always in the works.</div>
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <div class="faq-q" onclick="toggleFAQ(this)" aria-expanded="false">
+                        How do I place an order?
+                        <span class="faq-icon">+</span>
+                    </div>
+                    <div class="faq-a">
+                        <div class="faq-a-inner">Simply fill out the contact form below or reach out to us directly via
+                            WhatsApp or Instagram (@joos.byfas). Our team will get back to you promptly to confirm your
+                            order and delivery details.</div>
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <div class="faq-q" onclick="toggleFAQ(this)" aria-expanded="false">
+                        Is JOOS suitable for wholesale or bulk orders?
+                        <span class="faq-icon">+</span>
+                    </div>
+                    <div class="faq-a">
+                        <div class="faq-a-inner">Yes! We welcome wholesale inquiries, corporate orders, and event
+                            partnerships. Get in touch through the contact section and let us know your requirements —
+                            we'd love to work with you.</div>
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <div class="faq-q" onclick="toggleFAQ(this)" aria-expanded="false">
+                        Who is behind JOOS?
+                        <span class="faq-icon">+</span>
+                    </div>
+                    <div class="faq-a">
+                        <div class="faq-a-inner">JOOS is a brand under FAS International — a growing group of companies
+                            focused on building, structuring, and scaling quality-driven brands with a commitment to
+                            reliability and long-term consistency.</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section id="contact" aria-labelledby="contact-heading">
+        <div class="container">
+            <div class="contact-grid">
+                <div class="contact-info reveal-left">
+                    <p class="section-label">Get In Touch</p>
+                    <h2 class="section-title" id="contact-heading">Let's Talk<br /><em>Freshness.</em></h2>
+                    <p class="section-body">
+                        Whether you're looking to order, partner, or just want to learn more about JOOS — we're here and
+                        happy to connect. Freshness awaits.
+                    </p>
+                    <div class="contact-channels">
+                        <a href="https://wa.me/91XXXXXXXXXX" target="_blank" rel="noopener noreferrer"
+                            class="contact-channel" aria-label="Contact JOOS on WhatsApp">
+                            <div class="contact-channel-icon" aria-hidden="true">💬</div>
+                            <div>
+                                <div class="channel-label">WhatsApp</div>
+                                <div class="channel-value">Chat With Us Directly</div>
+                            </div>
+                        </a>
+                        <a href="https://www.instagram.com/joos.byfas" target="_blank" rel="noopener noreferrer"
+                            class="contact-channel" aria-label="Follow JOOS on Instagram">
+                            <div class="contact-channel-icon" aria-hidden="true">📷</div>
+                            <div>
+                                <div class="channel-label">Instagram</div>
+                                <div class="channel-value">@joos.byfas</div>
+                            </div>
+                        </a>
+                        <a href="mailto:hello@joos.byfas.com" class="contact-channel" aria-label="Email JOOS">
+                            <div class="contact-channel-icon" aria-hidden="true">✉️</div>
+                            <div>
+                                <div class="channel-label">Email</div>
+                                <div class="channel-value">hello@joos.byfas.com</div>
+                            </div>
+                        </a>
+                    </div>
+                </div>
+                <div class="contact-form-wrap reveal-right">
+                    <form class="contact-form" id="contactForm" novalidate>
+                        <div class="form-row">
+                            <div class="form-field">
+                                <label for="fname">First Name</label>
+                                <input type="text" id="fname" name="fname" placeholder="Your name" required
+                                    autocomplete="given-name" />
+                            </div>
+                            <div class="form-field">
+                                <label for="lname">Last Name</label>
+                                <input type="text" id="lname" name="lname" placeholder="Last name"
+                                    autocomplete="family-name" />
+                            </div>
+                        </div>
+                        <div class="form-field">
+                            <label for="email">Email Address</label>
+                            <input type="email" id="email" name="email" placeholder="you@example.com" required
+                                autocomplete="email" />
+                        </div>
+                        <div class="form-field">
+                            <label for="phone">Phone / WhatsApp</label>
+                            <input type="tel" id="phone" name="phone" placeholder="+91 XXXXX XXXXX"
+                                autocomplete="tel" />
+                        </div>
+                        <div class="form-field">
+                            <label for="interest">I'm Interested In</label>
+                            <select id="interest" name="interest">
+                                <option value="">Select an option</option>
+                                <option value="order">Placing an Order</option>
+                                <option value="wholesale">Wholesale / Bulk Order</option>
+                                <option value="partnership">Brand Partnership</option>
+                                <option value="other">General Inquiry</option>
+                            </select>
+                        </div>
+                        <div class="form-field">
+                            <label for="message">Message</label>
+                            <textarea id="message" name="message" placeholder="Tell us more about what you need..."
+                                rows="4"></textarea>
+                        </div>
+                        <button type="submit" class="form-submit">Send Message →</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAS TRUST STRIP -->
+    <div id="fas-trust" aria-label="A brand under FAS International">
+        <div class="fas-trust-inner">
+            <span class="fas-label">A proud brand under</span>
+            <div class="fas-divider" aria-hidden="true"></div>
+            <span class="fas-brand">FAS International</span>
+            <div class="fas-divider" aria-hidden="true"></div>
+            <span class="fas-tagline">Building brands built to last.</span>
+        </div>
+    </div>
+
+    <!-- FOOTER -->
+    <footer role="contentinfo">
+        <div class="container">
+            <div class="footer-top">
+                <div class="footer-brand">
+                    <div class="footer-logo">JOOS.</div>
+                    <p>Real juice, made fresh. At JOOS, freshness is our promise, our process, and our identity. Crafted
+                        with care under FAS International.</p>
+                    <p class="footer-tagline">"Freshness In Every Sip"</p>
+                    <div class="footer-social">
+                        <a href="https://www.instagram.com/joos.byfas" target="_blank" rel="noopener noreferrer"
+                            class="social-btn" aria-label="JOOS on Instagram">📷</a>
+                        <a href="https://wa.me/91XXXXXXXXXX" target="_blank" rel="noopener noreferrer"
+                            class="social-btn" aria-label="JOOS on WhatsApp">💬</a>
+                    </div>
+                </div>
+                <div class="footer-col">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="#about">Our Story</a></li>
+                        <li><a href="#products">Our Juices</a></li>
+                        <li><a href="#freshness">The Promise</a></li>
+                        <li><a href="#gallery">Gallery</a></li>
+                        <li><a href="#contact">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Our Juices</h4>
+                    <ul>
+                        <li><a href="#products">Watermelon</a></li>
+                        <li><a href="#products">Grape</a></li>
+                        <li><a href="#products">Custard Apple</a></li>
+                        <li><a href="#products">Iced Coffee</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Connect</h4>
+                    <ul>
+                        <li><a href="https://www.instagram.com/joos.byfas" target="_blank"
+                                rel="noopener noreferrer">@joos.byfas</a></li>
+                        <li><a href="mailto:hello@joos.byfas.com">hello@joos.byfas.com</a></li>
+                        <li><a href="https://wa.me/91XXXXXXXXXX" target="_blank" rel="noopener noreferrer">WhatsApp
+                                Us</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p class="footer-copyright">© 2024 JOOS by FAS International. All rights reserved.</p>
+                <div class="footer-links">
+                    <a href="#" aria-label="Privacy Policy">Privacy Policy</a>
+                    <a href="#" aria-label="Terms of Use">Terms of Use</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- WhatsApp Float -->
+    <a href="https://wa.me/91XXXXXXXXXX" target="_blank" rel="noopener noreferrer" class="whatsapp-float"
+        aria-label="Contact JOOS on WhatsApp">
+        <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+            <path
+                d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z" />
+        </svg>
+    </a>
+
+    <script src="src/js/main.js"></script>
+</body>
+
+</html>
